@@ -4,13 +4,20 @@
 <title>Kero Kero MonitoRSS - Bandcamp Mass Aggregator</title>
 <link>https://github.com/JeffreyGaydos/bandcamp-rss-feeds</link>
 <description>Essentially sends what you would normally get from bandcamp in an email, but as a discord notification instead, aggregated daily for multiple users.</description>
-<lastBuildDate>2026-11-25 20:45:34.421440</lastBuildDate>
+<lastBuildDate>2026-11-28 19:13:44.029589</lastBuildDate>
 <item>
 <title>Release update for **jeffg__g**</title>
-<guid>release-2026-11-25_20:42:42.425032-jeffg__g</guid>
+<guid>release-2026-11-28_19:10:52.640704-jeffg__g</guid>
 <link>N/A</link>
-<description>https://ninajirachi.bandcamp.com/album/i-love-my-computer-all-my-friends-are-inside-it https://erasedtapes.bandcamp.com/album/time-flies-so-what</description>
-<pubDate>2026-11-25 20:42:42.425032</pubDate>
+<description>https://mgnacrrrta.bandcamp.com/track/undiscovered-tragedies-nameless-stars</description>
+<pubDate>2026-11-28 19:10:52.640704</pubDate>
+</item>
+<item>
+<title>Release update for **bsg__**</title>
+<guid>release-2026-11-28_19:13:42.737430-bsg__</guid>
+<link>N/A</link>
+<description>https://whitelabrecs.bandcamp.com/album/everything-begins-again</description>
+<pubDate>2026-11-28 19:13:42.737430</pubDate>
 </item>
 
 </channel>

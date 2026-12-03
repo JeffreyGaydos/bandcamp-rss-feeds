@@ -4,13 +4,27 @@
 <title>Kero Kero MonitoRSS - Bandcamp Mass Aggregator</title>
 <link>https://github.com/JeffreyGaydos/bandcamp-rss-feeds</link>
 <description>Essentially sends what you would normally get from bandcamp in an email, but as a discord notification instead, aggregated daily for multiple users.</description>
-<lastBuildDate>2026-12-02 09:31:26.439532</lastBuildDate>
+<lastBuildDate>2026-12-03 13:56:42.861787</lastBuildDate>
 <item>
 <title>Release update for **jeffg__g**</title>
-<guid>release-2026-12-02_09:28:30.333067-jeffg__g</guid>
+<guid>release-2026-12-03_13:53:52.973802-jeffg__g</guid>
 <link>N/A</link>
-<description>https://stroomtv.bandcamp.com/album/sweetie</description>
-<pubDate>2026-12-02 09:28:30.333067</pubDate>
+<description>https://vai5000.bandcamp.com/track/name-ft-ia</description>
+<pubDate>2026-12-03 13:53:52.973802</pubDate>
+</item>
+<item>
+<title>Wishlist update for **bsg__**</title>
+<guid>wishlist-2026-12-03_13:56:41.251497-bsg__</guid>
+<link>N/A</link>
+<description>https://jogginghouse.bandcamp.com/album/inward</description>
+<pubDate>2026-12-03 13:56:41.251497</pubDate>
+</item>
+<item>
+<title>Release update for **bsg__**</title>
+<guid>release-2026-12-03_13:56:41.251741-bsg__</guid>
+<link>N/A</link>
+<description>https://vai5000.bandcamp.com/track/name-ft-ia https://whitelabrecs.bandcamp.com/album/music-for-tea</description>
+<pubDate>2026-12-03 13:56:41.251741</pubDate>
 </item>
 
 </channel>

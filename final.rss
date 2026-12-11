@@ -4,27 +4,20 @@
 <title>Kero Kero MonitoRSS - Bandcamp Mass Aggregator</title>
 <link>https://github.com/JeffreyGaydos/bandcamp-rss-feeds</link>
 <description>Essentially sends what you would normally get from bandcamp in an email, but as a discord notification instead, aggregated daily for multiple users.</description>
-<lastBuildDate>2026-12-10 01:50:03.016656</lastBuildDate>
+<lastBuildDate>2026-12-11 04:51:22.811091</lastBuildDate>
 <item>
 <title>Release update for **jeffg__g**</title>
-<guid>release-2026-12-10_01:47:10.266479-jeffg__g</guid>
+<guid>release-2026-12-11_04:48:30.678862-jeffg__g</guid>
 <link>N/A</link>
-<description>https://tkdpll.bandcamp.com/album/lunar-lagoon</description>
-<pubDate>2026-12-10 01:47:10.266479</pubDate>
-</item>
-<item>
-<title>Wishlist update for **bsg__**</title>
-<guid>wishlist-2026-12-10_01:50:01.790815-bsg__</guid>
-<link>N/A</link>
-<description>https://horselords.bandcamp.com/album/demand-to-be-taken-to-heaven-alive</description>
-<pubDate>2026-12-10 01:50:01.790815</pubDate>
+<description>https://totorro.bandcamp.com/album/3-vinyl-bundle https://vai5000.bandcamp.com/track/ineedu-w-kairui-picco-ft</description>
+<pubDate>2026-12-11 04:48:30.678862</pubDate>
 </item>
 <item>
 <title>Release update for **bsg__**</title>
-<guid>release-2026-12-10_01:50:01.791006-bsg__</guid>
+<guid>release-2026-12-11_04:51:21.526269-bsg__</guid>
 <link>N/A</link>
-<description>https://tkdpll.bandcamp.com/album/lunar-lagoon https://iamroosevelt.bandcamp.com/album/out-of-time https://sink4u.bandcamp.com/album/double-or-nothin</description>
-<pubDate>2026-12-10 01:50:01.791006</pubDate>
+<description>https://vai5000.bandcamp.com/track/ineedu-w-kairui-picco-ft</description>
+<pubDate>2026-12-11 04:51:21.526269</pubDate>
 </item>
 
 </channel>

@@ -4,20 +4,27 @@
 <title>Kero Kero MonitoRSS - Bandcamp Mass Aggregator</title>
 <link>https://github.com/JeffreyGaydos/bandcamp-rss-feeds</link>
 <description>Essentially sends what you would normally get from bandcamp in an email, but as a discord notification instead, aggregated daily for multiple users.</description>
-<lastBuildDate>2026-12-11 04:51:22.811091</lastBuildDate>
+<lastBuildDate>2026-12-12 04:36:15.485955</lastBuildDate>
+<item>
+<title>Wishlist update for **jeffg__g**</title>
+<guid>wishlist-2026-12-12_04:33:35.772981-jeffg__g</guid>
+<link>N/A</link>
+<description>https://etjusticepourtous.bandcamp.com/album/grand-theft-auto-vi-original-score-by-justice</description>
+<pubDate>2026-12-12 04:33:35.772981</pubDate>
+</item>
 <item>
 <title>Release update for **jeffg__g**</title>
-<guid>release-2026-12-11_04:48:30.678862-jeffg__g</guid>
+<guid>release-2026-12-12_04:33:35.773234-jeffg__g</guid>
 <link>N/A</link>
-<description>https://totorro.bandcamp.com/album/3-vinyl-bundle https://vai5000.bandcamp.com/track/ineedu-w-kairui-picco-ft</description>
-<pubDate>2026-12-11 04:48:30.678862</pubDate>
+<description>https://qasimnaqvi.bandcamp.com/album/agnus-dei-polyphony-for-synthesizer-2</description>
+<pubDate>2026-12-12 04:33:35.773234</pubDate>
 </item>
 <item>
 <title>Release update for **bsg__**</title>
-<guid>release-2026-12-11_04:51:21.526269-bsg__</guid>
+<guid>release-2026-12-12_04:36:14.262629-bsg__</guid>
 <link>N/A</link>
-<description>https://vai5000.bandcamp.com/track/ineedu-w-kairui-picco-ft</description>
-<pubDate>2026-12-11 04:51:21.526269</pubDate>
+<description>https://happychichester.bandcamp.com/album/test-time-newest-choose-cd-vinyl-download</description>
+<pubDate>2026-12-12 04:36:14.262629</pubDate>
 </item>
 
 </channel>

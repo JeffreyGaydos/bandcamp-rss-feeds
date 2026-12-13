@@ -9,7 +9,7 @@
 [collection_parser:jeffg__g]: Found 0 new collection items
 [collection_parser:jeffg__g]: Exited successfully
 [wishlist_parser:jeffg__g]: Found 245 links...
-[wishlist_parser:jeffg__g]: Found 1 new wishlist items
+[wishlist_parser:jeffg__g]: Found 0 new wishlist items
 [wishlist_parser:jeffg__g]: Exited successfully
 [release_parser:jeffg__g]: Pinging bandcamp release feed for user jeffg__g [https://ninajirachi.bandcamp.com/music]
 [release_parser:jeffg__g]: Found 16 links...
@@ -25,7 +25,7 @@
 [release_parser:jeffg__g]: Exited successfully
 [release_parser:jeffg__g]: Pinging bandcamp release feed for user jeffg__g [https://qasimnaqvi.bandcamp.com/music]
 [release_parser:jeffg__g]: Found 10 links...
-[release_parser:jeffg__g]: Found 1 new release items
+[release_parser:jeffg__g]: Found 0 new release items
 [release_parser:jeffg__g]: Exited successfully
 [release_parser:jeffg__g]: Pinging bandcamp release feed for user jeffg__g [https://erasedtapes.bandcamp.com/music]
 [release_parser:jeffg__g]: Found 16 links...
@@ -769,12 +769,11 @@
 [release_parser:jeffg__g]: Found 4 links...
 [release_parser:jeffg__g]: Found 0 new release items
 [release_parser:jeffg__g]: Exited successfully
-[rss_aggregator.py:unknown user...]: Created item Wishlist update for **jeffg__g**
-[rss_aggregator.py:unknown user...]: Created item Release update for **jeffg__g**
-[rss_aggregator.py:jeffg__g]: updating items.rss with 2 updates for this user
-[following_parser:bsg__]: Found 121 links...
+[rss_aggregator.py:jeffg__g]: No updates detected for this user
+[rss_aggregator.py:jeffg__g]: Exited successfully
+[following_parser:bsg__]: Found 122 links...
 [following_parser:bsg__]: Removed 1 artists that bsg__ no longer follows
-[following_parser:bsg__]: Found 0 new following items
+[following_parser:bsg__]: Found 1 new following items
 [following_parser:bsg__]: Exited successfully
 [collection_parser:bsg__]: Found 43 links...
 [collection_parser:bsg__]: Found 0 new collection items
@@ -892,7 +891,7 @@
 [release_parser:bsg__]: Exited successfully
 [release_parser:bsg__]: Pinging bandcamp release feed for user bsg__ [https://happychichester.bandcamp.com/music]
 [release_parser:bsg__]: Found 19 links...
-[release_parser:bsg__]: Found 1 new release items
+[release_parser:bsg__]: Found 0 new release items
 [release_parser:bsg__]: Exited successfully
 [release_parser:bsg__]: Pinging bandcamp release feed for user bsg__ [https://sweetfrancis.bandcamp.com/music]
 [release_parser:bsg__]: Found 1 links...
@@ -1262,7 +1261,11 @@
 [release_parser:bsg__]: Found 14 links...
 [release_parser:bsg__]: Found 0 new release items
 [release_parser:bsg__]: Exited successfully
-[rss_aggregator.py:unknown user...]: Created item Release update for **bsg__**
+[release_parser:bsg__]: Pinging bandcamp release feed for user bsg__ [NEW: https://toastclub.bandcamp.com/music]
+[release_parser:bsg__]: Found 5 links...
+[release_parser:bsg__]: Found 5 new release items
+[release_parser:bsg__]: Exited successfully
+[rss_aggregator.py:unknown user...]: Created item Following update for **bsg__**
 [rss_aggregator.py:bsg__]: updating items.rss with 1 updates for this user
-[user_orchestrator.py]: Updating final.rss at 2026-12-12 04:36:15.485955
+[user_orchestrator.py]: Updating final.rss at 2026-12-13 03:23:45.977445
 [user_orchestrator.py]: Exited successfully

@@ -4,13 +4,20 @@
 <title>Kero Kero MonitoRSS - Bandcamp Mass Aggregator</title>
 <link>https://github.com/JeffreyGaydos/bandcamp-rss-feeds</link>
 <description>Essentially sends what you would normally get from bandcamp in an email, but as a discord notification instead, aggregated daily for multiple users.</description>
-<lastBuildDate>2026-12-15 09:02:17.961912</lastBuildDate>
+<lastBuildDate>2026-12-18 17:02:07.356952</lastBuildDate>
+<item>
+<title>Release update for **jeffg__g**</title>
+<guid>release-2026-12-18_16:59:17.974725-jeffg__g</guid>
+<link>N/A</link>
+<description>https://jonnynash.bandcamp.com/track/on-my-way https://windows96.bandcamp.com/album/a-m https://vai5000.bandcamp.com/album/gloss-2</description>
+<pubDate>2026-12-18 16:59:17.974725</pubDate>
+</item>
 <item>
 <title>Release update for **bsg__**</title>
-<guid>release-2026-12-15_09:02:16.700817-bsg__</guid>
+<guid>release-2026-12-18_17:02:06.031148-bsg__</guid>
 <link>N/A</link>
-<description>https://natemercereau.bandcamp.com/track/theres-something-here-live-at-public-records</description>
-<pubDate>2026-12-15 09:02:16.700817</pubDate>
+<description>https://windows96.bandcamp.com/album/a-m https://vai5000.bandcamp.com/album/gloss-2</description>
+<pubDate>2026-12-18 17:02:06.031148</pubDate>
 </item>
 
 </channel>

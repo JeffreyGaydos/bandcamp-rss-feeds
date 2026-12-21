@@ -4,13 +4,20 @@
 <title>Kero Kero MonitoRSS - Bandcamp Mass Aggregator</title>
 <link>https://github.com/JeffreyGaydos/bandcamp-rss-feeds</link>
 <description>Essentially sends what you would normally get from bandcamp in an email, but as a discord notification instead, aggregated daily for multiple users.</description>
-<lastBuildDate>2026-12-19 16:08:57.501126</lastBuildDate>
+<lastBuildDate>2026-12-21 20:33:21.758103</lastBuildDate>
 <item>
 <title>Release update for **jeffg__g**</title>
-<guid>release-2026-12-19_16:06:06.297133-jeffg__g</guid>
+<guid>release-2026-12-21_20:30:28.457882-jeffg__g</guid>
 <link>N/A</link>
-<description>https://pacificcoliseum.bandcamp.com/album/silenzio-vol-2</description>
-<pubDate>2026-12-19 16:06:06.297133</pubDate>
+<description>https://radicaldreamland.bandcamp.com/album/of-the-devil-cardiac-arrest</description>
+<pubDate>2026-12-21 20:30:28.457882</pubDate>
+</item>
+<item>
+<title>Release update for **bsg__**</title>
+<guid>release-2026-12-21_20:33:20.528559-bsg__</guid>
+<link>N/A</link>
+<description>https://sink4u.bandcamp.com/track/santas-giving-plasma-for-christmas-this-year</description>
+<pubDate>2026-12-21 20:33:20.528559</pubDate>
 </item>
 
 </channel>

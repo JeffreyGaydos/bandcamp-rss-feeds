@@ -4,20 +4,20 @@
 <title>Kero Kero MonitoRSS - Bandcamp Mass Aggregator</title>
 <link>https://github.com/JeffreyGaydos/bandcamp-rss-feeds</link>
 <description>Essentially sends what you would normally get from bandcamp in an email, but as a discord notification instead, aggregated daily for multiple users.</description>
-<lastBuildDate>2026-12-21 20:33:21.758103</lastBuildDate>
+<lastBuildDate>2026-12-25 18:02:58.775541</lastBuildDate>
 <item>
-<title>Release update for **jeffg__g**</title>
-<guid>release-2026-12-21_20:30:28.457882-jeffg__g</guid>
+<title>Following update for **jeffg__g**</title>
+<guid>following-2026-12-25_18:00:04.676091-jeffg__g</guid>
 <link>N/A</link>
-<description>https://radicaldreamland.bandcamp.com/album/of-the-devil-cardiac-arrest</description>
-<pubDate>2026-12-21 20:30:28.457882</pubDate>
+<description>https://hyperpoprecords.bandcamp.com/music https://zzzorza.bandcamp.com/music</description>
+<pubDate>2026-12-25 18:00:04.676091</pubDate>
 </item>
 <item>
-<title>Release update for **bsg__**</title>
-<guid>release-2026-12-21_20:33:20.528559-bsg__</guid>
+<title>Wishlist update for **bsg__**</title>
+<guid>wishlist-2026-12-25_18:02:57.533699-bsg__</guid>
 <link>N/A</link>
-<description>https://sink4u.bandcamp.com/track/santas-giving-plasma-for-christmas-this-year</description>
-<pubDate>2026-12-21 20:33:20.528559</pubDate>
+<description>https://zzzorza.bandcamp.com/album/internet-niche-fame</description>
+<pubDate>2026-12-25 18:02:57.533699</pubDate>
 </item>
 
 </channel>

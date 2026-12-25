@@ -1,9 +1,9 @@
 [user_orchestrator.py]: Starting
 [user_orchestrator.py]: Clearing existing items from items.rss
 [user_orchestrator.py]: Prepping SSF files based on current users...
-[following_parser:jeffg__g]: Found 190 links...
+[following_parser:jeffg__g]: Found 192 links...
 [following_parser:jeffg__g]: Removed 1 artists that jeffg__g no longer follows
-[following_parser:jeffg__g]: Found 0 new following items
+[following_parser:jeffg__g]: Found 2 new following items
 [following_parser:jeffg__g]: Exited successfully
 [collection_parser:jeffg__g]: Found 151 links...
 [collection_parser:jeffg__g]: Found 0 new collection items
@@ -769,8 +769,16 @@
 [release_parser:jeffg__g]: Found 4 links...
 [release_parser:jeffg__g]: Found 0 new release items
 [release_parser:jeffg__g]: Exited successfully
-[rss_aggregator.py:jeffg__g]: No updates detected for this user
-[rss_aggregator.py:jeffg__g]: Exited successfully
+[release_parser:jeffg__g]: Pinging bandcamp release feed for user jeffg__g [NEW: https://hyperpoprecords.bandcamp.com/music]
+[release_parser:jeffg__g]: Found 16 links...
+[release_parser:jeffg__g]: Found 16 new release items
+[release_parser:jeffg__g]: Exited successfully
+[release_parser:jeffg__g]: Pinging bandcamp release feed for user jeffg__g [NEW: https://zzzorza.bandcamp.com/music]
+[release_parser:jeffg__g]: Found 20 links...
+[release_parser:jeffg__g]: Found 20 new release items
+[release_parser:jeffg__g]: Exited successfully
+[rss_aggregator.py:unknown user...]: Created item Following update for **jeffg__g**
+[rss_aggregator.py:jeffg__g]: updating items.rss with 1 updates for this user
 [following_parser:bsg__]: Found 122 links...
 [following_parser:bsg__]: Removed 1 artists that bsg__ no longer follows
 [following_parser:bsg__]: Found 0 new following items
@@ -778,8 +786,8 @@
 [collection_parser:bsg__]: Found 43 links...
 [collection_parser:bsg__]: Found 0 new collection items
 [collection_parser:bsg__]: Exited successfully
-[wishlist_parser:bsg__]: Found 475 links...
-[wishlist_parser:bsg__]: Found 0 new wishlist items
+[wishlist_parser:bsg__]: Found 476 links...
+[wishlist_parser:bsg__]: Found 1 new wishlist items
 [wishlist_parser:bsg__]: Exited successfully
 [release_parser:bsg__]: Pinging bandcamp release feed for user bsg__ [https://tkdpll.bandcamp.com/music]
 [release_parser:bsg__]: Found 16 links...
@@ -1265,7 +1273,7 @@
 [release_parser:bsg__]: Found 5 links...
 [release_parser:bsg__]: Found 0 new release items
 [release_parser:bsg__]: Exited successfully
-[rss_aggregator.py:bsg__]: No updates detected for this user
-[rss_aggregator.py:bsg__]: Exited successfully
-[user_orchestrator.py]: No updates found for final.rss
+[rss_aggregator.py:unknown user...]: Created item Wishlist update for **bsg__**
+[rss_aggregator.py:bsg__]: updating items.rss with 1 updates for this user
+[user_orchestrator.py]: Updating final.rss at 2026-12-25 18:02:58.775541
 [user_orchestrator.py]: Exited successfully
